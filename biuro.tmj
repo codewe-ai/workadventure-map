@@ -11,7 +11,7 @@
   "tilewidth": 32,
   "tileheight": 32,
   "nextlayerid": 11,
-  "nextobjectid": 5,
+  "nextobjectid": 6,
   "layers": [
     {
       "id": 1,
@@ -3968,16 +3968,6 @@
               "name": "jitsiClosable",
               "type": "bool",
               "value": true
-            },
-            {
-              "name": "jitsiTrigger",
-              "type": "string",
-              "value": "onaction"
-            },
-            {
-              "name": "jitsiTriggerMessage",
-              "type": "string",
-              "value": "Naciśnij spację, aby dołączyć do spotkania u prezesa."
             }
           ]
         },
@@ -4060,6 +4050,24 @@
             },
             {
               "name": "jitsiClosable",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Cisza · Start",
+          "type": "area",
+          "visible": true,
+          "rotation": 0,
+          "x": 320,
+          "y": 384,
+          "width": 160,
+          "height": 64,
+          "properties": [
+            {
+              "name": "silent",
               "type": "bool",
               "value": true
             }

@@ -7,10 +7,10 @@ Otwórz spacer.html w przeglądarce. Klikaj miejsca na mapie albo poruszaj się 
 | Miejsce | Działanie w WorkAdventure |
 | --- | --- |
 | Daily po prawej | Dziesięć miejsc. Wejście otwiera Jitsi. |
-| Prezes po lewej | W części z biurkiem wciśnij spację, aby dołączyć do osobnego Jitsi. Możesz przejść do łóżka bez uruchamiania spotkania. |
+| Prezes po lewej | Wejście do gabinetu automatycznie otwiera osobne Jitsi. Przejście na niebieski dywan kończy udział w spotkaniu. Po zejściu z dywanu do części z biurkiem Jitsi otworzy się ponownie. |
 | Niebieski dywan z łóżkiem i kanapą | Strefa ciszy do rozmów poza WorkAdventure i na czas AFK. Wyłącza bąbelki, nie uruchamia Jitsi. WorkAdventure sygnalizuje ciszę, a nie ręcznie ustawiony status nieobecności. |
 | 1:1 A i B | Podejdź do drugiej osoby przy fotelach. Rozmowa odbywa się w zwykłym bąbelku. Brak blokady wejścia i limitu dwóch rozmówców. |
-| Hol | Dziesięć możliwych pól startowych. Dwa stanowiska pracy na dole. |
+| Hol | Wszystkie 10 pól startowych pod logo jest wyciszonych. Poza tą strefą wracają zwykłe bąbelki. |
 
 Projekt przewiduje 10 osób jednocześnie. Mapa nie egzekwuje limitu logowań.
 
