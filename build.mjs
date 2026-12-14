@@ -1,4 +1,5 @@
-import { readFileSync, accessSync, copyFileSync } from 'node:fs';
+import { readFileSync, accessSync, copyFileSync, mkdirSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { ITiledMap } from '@workadventure/tiled-map-type-guard';
 import { optimize } from 'wa-map-optimizer';
 
@@ -19,11 +20,14 @@ check('./dist/');
 copyFileSync('office.js', 'dist/office.js');
 
 // Zestaw plików do publikacji pod adresem HTTPS.
-import { mkdirSync, writeFileSync } from 'node:fs';
 mkdirSync('docs', {recursive:true});
 writeFileSync('docs/.nojekyll','');
-copyFileSync('dist/biuro.tmj','docs/biuro.json');
-for (const ts of JSON.parse(readFileSync('dist/biuro.tmj','utf8')).tilesets) {
-  copyFileSync('dist/'+ts.image,'docs/'+ts.image);
+const hosted = JSON.parse(readFileSync('dist/biuro.tmj', 'utf8'));
+for (const ts of hosted.tilesets) {
+  const png = readFileSync('dist/'+ts.image);
+  const hash = createHash('sha256').update(png).digest('hex').slice(0,12);
+  ts.image = 'tiles-' + hash + '.png';
+  writeFileSync('docs/'+ts.image, png);
 }
+writeFileSync('docs/biuro.json', JSON.stringify(hosted, null, 2));
 copyFileSync('office.js','docs/office.js');
