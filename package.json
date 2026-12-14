@@ -1,0 +1,15 @@
+{
+  "name": "codewe-office",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "buildmap": "node build.mjs",
+    "upload": "npm run buildmap && upload-wa-map"
+  },
+  "devDependencies": {
+    "@workadventure/tiled-map-type-guard": "2.1.2",
+    "@workadventure/upload-maps": "1.8.1",
+    "wa-map-optimizer": "2.0.1"
+  }
+}
